@@ -83,6 +83,7 @@ I'm actively seeking **freelance Unity projects**, **remote game development rol
 ## 📫 Get in Touch
 
 - **Email**: [tauseefahmad.cieltech@gmail.com](mailto:tauseefahmad.cieltech@gmail.com)
+- - **Email**: [tauseefahmad050@gmail.com](mailto:tauseefahmad050@gmail.com)
 - **LinkedIn**: [Tauseef Ahmad](https://www.linkedin.com/in/tadev/)
 
 <!-- <h3 align="left">Languages and Tools:</h3>
